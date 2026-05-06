@@ -1,0 +1,6 @@
+speechrecognition
+pyttsx3
+ollama
+requests
+beautifulsoup4
+feedparser

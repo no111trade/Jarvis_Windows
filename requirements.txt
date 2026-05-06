@@ -1,0 +1,1 @@
+speechrecognition\npyttsx3\nollama\nrequests\nbeautifulsoup4\nfeedparser
